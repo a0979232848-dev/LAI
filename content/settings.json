@@ -1,0 +1,28 @@
+{
+  "license": "1110339084",
+  "address": "桃園市中壢區青商路56號",
+  "hours": "週一至週五 12:00–19:00",
+  "line_id": "@674qaraw",
+  "line_url": "https://line.me/R/ti/p/%40674qaraw",
+  "facebook": "https://www.facebook.com/thjcoh/",
+  "instagram": "https://www.instagram.com/ahome_fromhome/",
+  "pickup": "青埔國小（老師走路接送）、青園國小與芭里國小（專車接送，老師跟車）",
+  "phones": [
+    {
+      "name": "恆美館",
+      "number": "03-2870962"
+    },
+    {
+      "name": "69號教室",
+      "number": "03-2878978"
+    },
+    {
+      "name": "75號教室",
+      "number": "03-2873909"
+    },
+    {
+      "name": "小綠屋教室",
+      "number": "03-2870336"
+    }
+  ]
+}
