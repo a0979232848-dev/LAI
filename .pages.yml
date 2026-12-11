@@ -1,0 +1,112 @@
+# 同學家網站後台設定（Pages CMS）
+media:
+  input: img/uploads
+  output: img/uploads
+
+content:
+  - name: news
+    label: 最新消息
+    type: file
+    path: content/news.json
+    list: true
+    fields:
+      - name: title
+        label: 標題
+        type: string
+        required: true
+      - name: date
+        label: 日期
+        type: date
+      - name: body
+        label: 內容
+        type: text
+      - name: image
+        label: 照片（可不放）
+        type: image
+      - name: pinned
+        label: 置頂
+        type: boolean
+
+  - name: environment
+    label: 教室環境照片
+    type: file
+    path: content/environment.json
+    list: true
+    fields:
+      - name: image
+        label: 照片
+        type: image
+        required: true
+      - name: caption
+        label: 說明（例如：恆美館閱讀角）
+        type: string
+
+  - name: testimonials
+    label: 家長回饋
+    type: file
+    path: content/testimonials.json
+    list: true
+    fields:
+      - name: quote
+        label: 回饋內容（需經家長同意）
+        type: text
+        required: true
+      - name: who
+        label: 署名（例如：二年級家長）
+        type: string
+
+  - name: faq
+    label: 家長常見問題
+    type: file
+    path: content/faq.json
+    list: true
+    fields:
+      - name: q
+        label: 問題
+        type: string
+        required: true
+      - name: a
+        label: 回答
+        type: text
+        required: true
+
+  - name: settings
+    label: 聯絡資料與基本資訊
+    type: file
+    path: content/settings.json
+    fields:
+      - name: license
+        label: 立案字號
+        type: string
+      - name: address
+        label: 地址
+        type: string
+      - name: hours
+        label: 照顧時間
+        type: string
+      - name: pickup
+        label: 接送學校與方式
+        type: text
+      - name: line_id
+        label: LINE ID
+        type: string
+      - name: line_url
+        label: LINE 加好友連結
+        type: string
+      - name: facebook
+        label: Facebook 網址
+        type: string
+      - name: instagram
+        label: Instagram 網址
+        type: string
+      - name: phones
+        label: 各館電話
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: 館別
+            type: string
+          - name: number
+            label: 電話
+            type: string
